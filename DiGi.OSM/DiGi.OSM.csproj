@@ -23,7 +23,7 @@
   <ItemGroup>
     <PackageReference Include="OsmSharp" Version="6.2.0" />
     <!-- Copied verbatim from DiGi.GIS.IO: the Footprint attribute/provenance bags are JsonObject. -->
-    <PackageReference Include="System.Text.Json" Version="10.0.9" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
   <ItemGroup>
     <!-- The reader returns DiGi.GIS.IO's Footprint (the shared open-building-dataset contract of
